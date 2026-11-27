@@ -176,7 +176,6 @@ taxif.us
 testdomainname.xyz
 thejungla.com
 themathoffun.xyz
-thisthingrighthere.store
 timurpoyraz.com
 topsun.pw
 totallynotaproxy.com
@@ -190,9 +189,7 @@ uuuuuuuuu.uk
 vanilcraft.ru
 verifica.live
 videomy.online
-videonew.online
 vinny-stinks-like-dudu.com
-vpn.52oupa.com
 wakou-engineering-univ.site
 wealthify.fr
 webtester.cc
@@ -223,7 +220,6 @@ www-proxy.gelaxiz.xyz
 www-proxy.hidester.one
 www-proxy.huorbx.com
 www-proxy.jakemarco.xyz
-www-proxy.ladifsoftware.com
 www-proxy.midoghanam.site
 www-proxy.p2pear.asia
 www-proxy.pyxelworld.com
@@ -236,7 +232,6 @@ www-rf4.forestberrypi.com
 www-signature-calc.30t.online
 www-testus.spiderprx.com
 www-theweb.deersserverhosting.com
-www-vpn.52oupa.com
 www-web.sshub.win
 www-webproxy.ipstar.io
 www-webprxsvc.drewcotech.com

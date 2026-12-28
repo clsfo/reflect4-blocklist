@@ -219,6 +219,7 @@ www-proxy.midoghanam.site
 www-proxy.pyxelworld.com
 www-proxy.sayed.page
 www-proxy.spin.rip
+www-proxy.tykki.cyou
 www-proxy.valentiin.com
 www-q.nolife.uk
 www-reflect4.buachi.work
